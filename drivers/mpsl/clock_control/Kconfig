@@ -9,7 +9,8 @@ config CLOCK_CONTROL_MPSL
 	depends on MPSL
 	depends on CLOCK_CONTROL
 	depends on !MPSL_USE_EXTERNAL_CLOCK_CONTROL
-	default y
+	default n
+	select DEPRECATED
 	select CLOCK_CONTROL_NRF_FORCE_ALT
 	help
 	  Use the clock driver provided as part of the MPSL library.
